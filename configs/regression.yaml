@@ -1,0 +1,4 @@
+regression:
+  default_threshold: 0.1
+  tail_quantile: 0.95
+  broad_quantiles: [0.50, 0.90, 0.95]

@@ -1,0 +1,8 @@
+id: ebike_wrong_way_009
+category: bike
+map: Town03
+ego: {start: {x: 20, y: 15, yaw: 90}, goal: {x: 150, y: 15}, target_speed_mps: 3.0}
+actors: [{type: ebike, spawn: {x: 100, y: 15}, behavior: {action: wrong_way, speed_mps: 4.2}}]
+environment: {weather: rainy}
+parameters: {}
+tags: [ebike, wrong_way]

@@ -1,0 +1,8 @@
+id: temporary_barrier_015
+category: blocked_lane
+map: Town04
+ego: {start: {x: 20, y: 15, yaw: 90}, goal: {x: 150, y: 15}, target_speed_mps: 2.5}
+actors: [{type: barrier, spawn: {x: 78, y: 15}, behavior: {action: temporary_obstacle}}]
+environment: {weather: clear}
+parameters: {}
+tags: [infrastructure, temporary_barrier]

@@ -1,0 +1,8 @@
+id: rejoin_traffic_019
+category: intersection
+map: Town03
+ego: {start: {x: 20, y: 15, yaw: 90}, goal: {x: 150, y: 15}, target_speed_mps: 3.0}
+actors: [{type: vehicle, spawn: {x: 92, y: 15}, behavior: {action: rejoin_traffic, speed_mps: 5.0}}]
+environment: {weather: clear}
+parameters: {}
+tags: [delivery, rejoin, intersection]

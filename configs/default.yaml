@@ -1,0 +1,14 @@
+runtime:
+  simulator: synthetic
+  workers: 1
+  output_dir: outputs
+  max_steps: 600
+  dt_seconds: 0.1
+
+kll:
+  k: 200
+
+bootstrap:
+  iterations: 2000
+  confidence_level: 0.95
+  seed: 42

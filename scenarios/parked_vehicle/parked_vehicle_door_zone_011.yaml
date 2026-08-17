@@ -1,0 +1,8 @@
+id: parked_vehicle_door_zone_011
+category: parked_vehicle
+map: Town03
+ego: {start: {x: 20, y: 15, yaw: 90}, goal: {x: 150, y: 15}, target_speed_mps: 2.8}
+actors: [{type: parked_vehicle, spawn: {x: 75, y: 12}, behavior: {action: door_open, trigger_distance_m: 8}}]
+environment: {weather: clear}
+parameters: {}
+tags: [parked_vehicle, door_zone]

@@ -1,0 +1,8 @@
+id: bike_crossing_008
+category: bike
+map: Town03
+ego: {start: {x: 20, y: 15, yaw: 90}, goal: {x: 150, y: 15}, target_speed_mps: 3.0}
+actors: [{type: bicycle, spawn: {x: 75, y: 25}, behavior: {action: cross_road, speed_mps: 3.5}}]
+environment: {weather: clear}
+parameters: {}
+tags: [bike, crossing]

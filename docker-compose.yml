@@ -1,0 +1,16 @@
+services:
+  carla:
+    image: carlasim/carla:0.9.15
+    command: ["/bin/bash", "CarlaUE4.sh", "-RenderOffScreen", "-nosound"]
+    ports:
+      - "2000:2000"
+      - "2001:2001"
+    gpus: all
+    shm_size: 2gb
+  evaluator:
+    image: python:3.11-slim
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    command: ["bash", "-lc", "pip install -e . && delivery-sim run --baseline baseline --candidate candidate --seeds 1 --simulator synthetic"]
+    profiles: ["demo"]

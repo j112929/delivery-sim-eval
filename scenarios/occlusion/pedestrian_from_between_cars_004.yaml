@@ -1,0 +1,8 @@
+id: pedestrian_from_between_cars_004
+category: occlusion
+map: Town03
+ego: {start: {x: 20, y: 15, yaw: 90}, goal: {x: 150, y: 15}, target_speed_mps: 3.0}
+actors: [{type: pedestrian, spawn: {x: 77, y: 18}, behavior: {action: emerge_from_between_cars, speed_mps: 1.7}}]
+environment: {weather: clear}
+parameters: {}
+tags: [pedestrian, occlusion, parked_cars]

@@ -1,0 +1,8 @@
+id: construction_zone_014
+category: construction_zone
+map: Town04
+ego: {start: {x: 20, y: 15, yaw: 90}, goal: {x: 150, y: 15}, target_speed_mps: 2.5}
+actors: [{type: barrier, spawn: {x: 82, y: 15}, behavior: {action: partial_lane_closure}}]
+environment: {weather: clear}
+parameters: {}
+tags: [infrastructure, construction]

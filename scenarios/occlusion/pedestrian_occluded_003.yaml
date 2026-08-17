@@ -1,0 +1,8 @@
+id: pedestrian_occluded_003
+category: occlusion
+map: Town03
+ego: {start: {x: 20, y: 15, yaw: 90}, goal: {x: 150, y: 15}, target_speed_mps: 3.0}
+actors: [{type: pedestrian, spawn: {x: 76, y: 20}, behavior: {action: emerge_from_occlusion, speed_mps: 1.5}}]
+environment: {weather: clear, occlusion: parked_van}
+parameters: {}
+tags: [pedestrian, occlusion]

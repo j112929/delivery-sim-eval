@@ -1,0 +1,8 @@
+id: group_crossing_005
+category: pedestrian
+map: Town03
+ego: {start: {x: 20, y: 15, yaw: 90}, goal: {x: 150, y: 15}, target_speed_mps: 3.0}
+actors: [{type: pedestrian_group, count: 4, spawn: {x: 72, y: 22}, behavior: {action: cross_road, speed_mps: 1.2}}]
+environment: {weather: cloudy}
+parameters: {}
+tags: [pedestrian, group, crossing]

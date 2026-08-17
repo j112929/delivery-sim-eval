@@ -1,0 +1,8 @@
+id: deadlock_020
+category: deadlock
+map: Town04
+ego: {start: {x: 20, y: 15, yaw: 90}, goal: {x: 150, y: 15}, target_speed_mps: 2.0}
+actors: [{type: vehicle, spawn: {x: 78, y: 15}, behavior: {action: mutual_blocking}}]
+environment: {weather: rainy}
+parameters: {}
+tags: [planning, deadlock, blocked]

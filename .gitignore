@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+outputs/
+test-outputs*/
+verify-outputs/
+*.sqlite
+*.duckdb
+.agents/
+.claude/
+*.egg-info/

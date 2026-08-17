@@ -1,0 +1,16 @@
+id: pedestrian_crossing_001
+category: pedestrian
+map: Town03
+ego:
+  start: {x: 20, y: 15, yaw: 90}
+  goal: {x: 150, y: 15}
+  target_speed_mps: 3.0
+actors:
+  - type: pedestrian
+    spawn: {x: 70, y: 20}
+    behavior: {action: cross_road, speed_mps: 1.5, trigger_distance_m: 15}
+environment: {weather: clear}
+parameters:
+  pedestrian_speed: {values: [0.8, 1.2, 1.6, 2.0]}
+  trigger_distance: {values: [10, 15, 20]}
+tags: [pedestrian, vulnerable_road_user, crossing]
